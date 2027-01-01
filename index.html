@@ -6,12 +6,12 @@
     <title>St. Andrew's Pharmacy — Ħal Luqa, Malta</title>
     <meta
       name="description"
-      content="Independent community pharmacy on 25 Triq Dun Pawl, Ħal Luqa, Malta. Personalised pharmacy care, on-site clinic, skincare & beauty, live opening hours, and 2027 duty dates."
+      content="Independent community pharmacy on 25 Triq Dun Pawl, Ħal Luqa, Malta. Personalised pharmacy care, on-site clinic, skincare &amp; beauty, live opening hours, and 2027 duty dates."
     />
     <meta property="og:title" content="St. Andrew's Pharmacy — Ħal Luqa, Malta" />
     <meta
       property="og:description"
-      content="Personalised pharmacy care, health essentials, skincare & beauty, and on-site clinic support at 25 Triq Dun Pawl, Ħal Luqa."
+      content="Personalised pharmacy care, health essentials, skincare &amp; beauty, and on-site clinic support at 25 Triq Dun Pawl, Ħal Luqa."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -21,9 +21,1561 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: [
+                'Inter',
+                'ui-sans-serif',
+                'system-ui',
+                '-apple-system',
+                'BlinkMacSystemFont',
+                'Segoe UI',
+                'Roboto',
+                'sans-serif',
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+    <style>
+      html {
+        font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        scroll-behavior: smooth;
+        scroll-padding-top: 5rem;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
   </head>
   <body class="bg-white text-[#072E25] antialiased selection:bg-[#ECFDF7] selection:text-[#0F6E57]">
-    <div id="root"></div>
-    <script type="module" src="./src/main.tsx"></script>
+    <div class="min-h-screen bg-white text-[#072E25] overflow-x-hidden">
+      <!-- 1. Top Announcement Bar -->
+      <div class="bg-[#072E25] text-white border-b border-[#0F6E57]/30">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2.5 text-center text-xs sm:px-6 sm:text-sm">
+          <span class="inline-flex items-center rounded bg-[#0F6E57] px-2 py-0.5 text-[11px] font-semibold tracking-wider text-[#ECFDF7] uppercase">
+            UPDATE
+          </span>
+          <span class="font-semibold text-white">
+            Extended Opening Hours Coming Soon
+          </span>
+          <span class="hidden sm:inline text-[#8FC5B6]" aria-hidden="true">·</span>
+          <span class="text-[#CDE7DF] tabular-nums">
+            Current hours: Mon–Sat 08:00–13:00 &amp; 16:00–19:00
+          </span>
+        </div>
+      </div>
+
+      <!-- 2. Sticky Navigation Bar -->
+      <header class="sticky top-0 z-40 border-b border-[#E3ECE9] bg-white/95 backdrop-blur-md">
+        <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:gap-8">
+          <a
+            href="#top"
+            class="flex items-center gap-3 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] rounded-lg"
+          >
+            <svg
+              viewBox="0 0 40 40"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-9 w-9 shrink-0"
+              aria-hidden="true"
+            >
+              <rect width="40" height="40" rx="10" fill="#0F6E57" />
+              <rect x="16.5" y="8.5" width="7" height="23" rx="2" fill="#FFFFFF" />
+              <rect x="8.5" y="16.5" width="23" height="7" rx="2" fill="#FFFFFF" />
+              <circle cx="20" cy="20" r="2.2" fill="#0F6E57" />
+            </svg>
+            <div class="leading-tight">
+              <span class="block text-base font-bold tracking-tight text-[#072E25] whitespace-nowrap">
+                St. Andrew's Pharmacy
+              </span>
+              <span class="block text-xs font-medium text-[#4E6E65] whitespace-nowrap">
+                Ħal Luqa, Malta
+              </span>
+            </div>
+          </a>
+
+          <nav
+            aria-label="Primary navigation"
+            class="hidden md:flex items-center gap-6 text-sm font-medium text-[#2A4D44]"
+          >
+            <a href="#opening-hours" class="whitespace-nowrap shrink-0 py-1 hover:text-[#0F6E57] transition-colors">
+              Opening Hours
+            </a>
+            <a href="#duty-dates" class="whitespace-nowrap shrink-0 py-1 hover:text-[#0F6E57] transition-colors">
+              2027 Duty Dates
+            </a>
+            <a href="#services" class="whitespace-nowrap shrink-0 py-1 hover:text-[#0F6E57] transition-colors">
+              Services
+            </a>
+            <a href="#location" class="whitespace-nowrap shrink-0 py-1 hover:text-[#0F6E57] transition-colors">
+              Location
+            </a>
+          </nav>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <a
+              href="tel:+35621820795"
+              class="hidden sm:inline-flex items-center gap-2 rounded-xl bg-[#0F6E57] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#072E25] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap shrink-0 tabular-nums"
+            >
+              <i data-lucide="phone" class="h-4 w-4 shrink-0" aria-hidden="true"></i>
+              <span>Call +356 2182 0795</span>
+            </a>
+
+            <button
+              type="button"
+              id="mobile-menu-btn"
+              aria-expanded="false"
+              aria-controls="mobile-nav-drawer"
+              aria-label="Open navigation menu"
+              class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#D8E7E2] bg-white text-[#072E25] transition-colors hover:bg-[#F7FAF9] md:hidden"
+            >
+              <span id="mobile-menu-icon-open">
+                <i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
+              </span>
+              <span id="mobile-menu-icon-close" class="hidden">
+                <i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div
+          id="mobile-nav-drawer"
+          class="hidden border-t border-[#E3ECE9] bg-white px-4 py-4 md:hidden"
+        >
+          <nav
+            aria-label="Mobile navigation"
+            class="flex flex-col gap-1 text-base font-medium text-[#072E25]"
+          >
+            <a href="#opening-hours" class="mobile-nav-link rounded-xl px-3 py-3 hover:bg-[#F7FAF9]">
+              Opening Hours
+            </a>
+            <a href="#duty-dates" class="mobile-nav-link rounded-xl px-3 py-3 hover:bg-[#F7FAF9]">
+              2027 Duty Dates
+            </a>
+            <a href="#services" class="mobile-nav-link rounded-xl px-3 py-3 hover:bg-[#F7FAF9]">
+              Services
+            </a>
+            <a href="#location" class="mobile-nav-link rounded-xl px-3 py-3 hover:bg-[#F7FAF9]">
+              Location
+            </a>
+            <a
+              href="tel:+35621820795"
+              class="mobile-nav-link mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F6E57] px-4 py-3 text-sm font-semibold text-white hover:bg-[#072E25] tabular-nums"
+            >
+              <i data-lucide="phone" class="h-4 w-4" aria-hidden="true"></i>
+              <span>Call +356 2182 0795</span>
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="top">
+        <!-- 3. Hero Section -->
+        <section class="relative bg-gradient-to-b from-[#F7FAF9] to-white pt-10 pb-14 sm:pt-14 sm:pb-20 border-b border-[#E7F0ED]">
+          <div class="mx-auto grid max-w-6xl items-start gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12">
+            <!-- Left Hero Column -->
+            <div class="lg:col-span-7">
+              <!-- Status + Google Rating Row -->
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-2 mb-6">
+                <div
+                  id="hero-status-badge"
+                  class="inline-flex items-center gap-2 rounded-lg border border-[#D8E7E2] bg-white px-3 py-1.5 text-sm font-medium text-[#2A4D44]"
+                >
+                  <i data-lucide="clock" class="h-4 w-4 shrink-0" aria-hidden="true"></i>
+                  <span id="hero-status-label" class="font-semibold">Checking hours</span>
+                  <span aria-hidden="true" class="opacity-50">·</span>
+                  <span id="hero-status-detail" class="tabular-nums">Europe/Malta time</span>
+                </div>
+
+                <div class="inline-flex items-center gap-1.5 text-sm font-medium text-[#2A4D44]">
+                  <i data-lucide="star" class="h-4 w-4 fill-amber-400 text-amber-500 shrink-0" aria-hidden="true"></i>
+                  <span class="tabular-nums">4.4 / 5 · 20 Google reviews</span>
+                </div>
+              </div>
+
+              <h1
+                class="text-3xl font-bold tracking-tight text-[#072E25] sm:text-4xl lg:text-[46px] lg:leading-[1.12] max-w-2xl"
+                style="text-wrap: balance;"
+              >
+                Your trusted community pharmacy in Ħal Luqa.
+              </h1>
+
+              <p class="mt-5 max-w-xl text-base leading-relaxed text-[#385850] sm:text-lg">
+                Personalised pharmacy care, health essentials, skincare &amp; beauty, and
+                on-site clinic support right on 25 Triq Dun Pawl.
+              </p>
+
+              <!-- Hero Actions -->
+              <div class="mt-8 flex flex-wrap items-center gap-3">
+                <a
+                  href="tel:+35621820795"
+                  class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F6E57] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#072E25] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap tabular-nums"
+                >
+                  <i data-lucide="phone" class="h-4 w-4 shrink-0" aria-hidden="true"></i>
+                  <span>Call +356 2182 0795</span>
+                </a>
+
+                <a
+                  href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x130e5b62bbacecd9:0xa9ea35562ab455ba?entry=gemini&utm_source=gemini&utm_campaign=gem-default"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 rounded-xl border border-[#C5DDD5] bg-white px-5 py-3 text-sm font-semibold text-[#072E25] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7]/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap"
+                >
+                  <i data-lucide="navigation" class="h-4 w-4 text-[#0F6E57] shrink-0" aria-hidden="true"></i>
+                  <span>Get Directions</span>
+                </a>
+
+                <a
+                  href="https://www.facebook.com/standrewpharmacyluqa/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 rounded-xl border border-[#D8E7E2] bg-[#F7FAF9] px-4 py-3 text-sm font-medium text-[#2A4D44] transition-colors hover:border-[#0F6E57] hover:text-[#072E25] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap"
+                >
+                  <i data-lucide="facebook" class="h-4 w-4 text-[#0F6E57] shrink-0" aria-hidden="true"></i>
+                  <span>Facebook Page</span>
+                </a>
+              </div>
+
+              <!-- Malta Live Time Strip -->
+              <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#4E6E65]">
+                <span class="font-medium text-[#072E25]">
+                  Live Malta Time (<span id="hero-malta-tz">CET</span>):
+                </span>
+                <span id="hero-malta-time" class="font-semibold text-[#0F6E57] tabular-nums">--:--:--</span>
+                <span aria-hidden="true">·</span>
+                <span id="hero-malta-date">Loading date...</span>
+              </div>
+            </div>
+
+            <!-- Right Quick Details Card -->
+            <div class="lg:col-span-5">
+              <div class="rounded-2xl border border-[#D8E7E2] bg-white p-6 shadow-sm">
+                <div class="flex items-center justify-between border-b border-[#EBF2EF] pb-4">
+                  <div>
+                    <h2 class="text-base font-semibold text-[#072E25]">
+                      Quick Details
+                    </h2>
+                    <p class="text-xs text-[#4E6E65]">
+                      Verified pharmacy information
+                    </p>
+                  </div>
+                  <svg
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-8 w-8 shrink-0"
+                    aria-hidden="true"
+                  >
+                    <rect width="40" height="40" rx="10" fill="#0F6E57" />
+                    <rect x="16.5" y="8.5" width="7" height="23" rx="2" fill="#FFFFFF" />
+                    <rect x="8.5" y="16.5" width="23" height="7" rx="2" fill="#FFFFFF" />
+                    <circle cx="20" cy="20" r="2.2" fill="#0F6E57" />
+                  </svg>
+                </div>
+
+                <dl class="mt-5 space-y-4 text-sm">
+                  <!-- Address with Copy button -->
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-start gap-3">
+                      <i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-[#0F6E57]" aria-hidden="true"></i>
+                      <div>
+                        <dt class="text-xs font-medium text-[#4E6E65]">Address</dt>
+                        <dd class="mt-0.5 font-medium text-[#072E25]">
+                          25 Triq Dun Pawl, Ħal Luqa, LQA 1724, Malta
+                        </dd>
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      data-copy="25 Triq Dun Pawl, Ħal Luqa, LQA 1724, Malta"
+                      data-copy-label="Address"
+                      class="copy-btn inline-flex items-center gap-1.5 rounded-lg border border-[#D8E7E2] bg-[#F7FAF9] px-2.5 py-1.5 text-xs font-medium text-[#072E25] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7] shrink-0"
+                    >
+                      <span class="copy-state-default inline-flex items-center gap-1.5">
+                        <i data-lucide="copy" class="h-3.5 w-3.5 text-[#4E6E65]" aria-hidden="true"></i>
+                        <span>Copy</span>
+                      </span>
+                      <span class="copy-state-done hidden items-center gap-1.5">
+                        <i data-lucide="check" class="h-3.5 w-3.5 text-[#0F6E57]" aria-hidden="true"></i>
+                        <span>Copied</span>
+                      </span>
+                    </button>
+                  </div>
+
+                  <!-- Opening Hours -->
+                  <div class="flex items-start gap-3 pt-2 border-t border-[#F0F5F3]">
+                    <i data-lucide="clock" class="mt-0.5 h-4 w-4 shrink-0 text-[#0F6E57]" aria-hidden="true"></i>
+                    <div>
+                      <dt class="text-xs font-medium text-[#4E6E65]">Opening Hours</dt>
+                      <dd class="mt-0.5 font-medium text-[#072E25] tabular-nums">
+                        Mon–Sat: 08:00–13:00 &amp; 16:00–19:00
+                      </dd>
+                      <dd class="text-xs text-[#4E6E65]">
+                        Sunday: Closed (open on scheduled 2027 duty dates)
+                      </dd>
+                    </div>
+                  </div>
+
+                  <!-- Next Sunday Duty -->
+                  <div class="flex items-start gap-3 pt-2 border-t border-[#F0F5F3]">
+                    <i data-lucide="calendar" class="mt-0.5 h-4 w-4 shrink-0 text-[#0F6E57]" aria-hidden="true"></i>
+                    <div>
+                      <dt class="text-xs font-medium text-[#4E6E65]">Next Sunday Duty</dt>
+                      <dd id="hero-next-sunday-duty" class="mt-0.5 font-medium text-[#072E25]">
+                        Sunday, 7 March 2027
+                      </dd>
+                      <dd id="hero-next-sunday-hours" class="text-xs text-[#4E6E65] tabular-nums">
+                        Duty hours: 09:00–12:00 &amp; 16:00–19:00
+                      </dd>
+                    </div>
+                  </div>
+
+                  <!-- Direct Email -->
+                  <div class="flex items-start gap-3 pt-2 border-t border-[#F0F5F3]">
+                    <i data-lucide="mail" class="mt-0.5 h-4 w-4 shrink-0 text-[#0F6E57]" aria-hidden="true"></i>
+                    <div class="min-w-0">
+                      <dt class="text-xs font-medium text-[#4E6E65]">Direct Email</dt>
+                      <dd class="mt-0.5 truncate">
+                        <a
+                          href="mailto:standrewpharmacyluqa@gmail.com"
+                          class="font-medium text-[#0F6E57] hover:underline break-all"
+                        >
+                          standrewpharmacyluqa@gmail.com
+                        </a>
+                      </dd>
+                    </div>
+                  </div>
+                </dl>
+
+                <!-- Soft amber highlight box -->
+                <div class="mt-5 rounded-xl border border-amber-200 bg-amber-50/90 p-3.5 text-amber-950">
+                  <p class="text-xs font-semibold tracking-wide text-amber-900">
+                    Extended Hours Coming Soon
+                  </p>
+                  <p class="mt-1 text-xs leading-relaxed text-amber-800">
+                    We are preparing expanded opening times for the Ħal Luqa community.
+                    Follow our Facebook page for the launch announcement.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Opening Hours Section -->
+        <section id="opening-hours" class="bg-white py-16 sm:py-20">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+              <div>
+                <h2 class="text-2xl font-bold tracking-tight text-[#072E25] sm:text-3xl">
+                  Opening Hours
+                </h2>
+                <p class="mt-2 max-w-2xl text-sm text-[#4E6E65] sm:text-base">
+                  Regular community hours at 25 Triq Dun Pawl. Today's day is
+                  highlighted automatically in Malta time.
+                </p>
+              </div>
+
+              <div class="inline-flex items-center gap-2.5 rounded-xl border border-[#D8E7E2] bg-[#F7FAF9] px-4 py-2.5 text-sm shrink-0">
+                <i data-lucide="clock" class="h-4 w-4 text-[#0F6E57] shrink-0" aria-hidden="true"></i>
+                <span class="text-[#4E6E65]">Malta (<span id="hours-malta-tz">CET</span>):</span>
+                <span id="hours-malta-time" class="font-semibold text-[#072E25] tabular-nums">--:--:--</span>
+              </div>
+            </div>
+
+            <div class="mt-8 grid gap-8 lg:grid-cols-12 items-stretch">
+              <!-- Weekly Schedule Table -->
+              <div class="lg:col-span-8 overflow-hidden rounded-2xl border border-[#D8E7E2] bg-white">
+                <div id="weekly-schedule-list" class="divide-y divide-[#EDF3F1]"></div>
+              </div>
+
+              <!-- Side Card: More flexible hours ahead -->
+              <div class="lg:col-span-4 flex flex-col justify-between rounded-2xl border border-[#D8E7E2] bg-[#F7FAF9] p-6">
+                <div>
+                  <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#ECFDF7] text-[#0F6E57] border border-[#C6E8DC]">
+                    <i data-lucide="clock" class="h-5 w-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="mt-5 text-lg font-semibold text-[#072E25]">
+                    More flexible hours ahead
+                  </h3>
+                  <p class="mt-2.5 text-sm leading-relaxed text-[#385850]">
+                    Extended opening hours are coming soon to give Ħal Luqa residents
+                    even easier access to prescriptions, consultations, and everyday care.
+                  </p>
+                  <p class="mt-3 text-sm leading-relaxed text-[#385850]">
+                    Until then, we remain open Monday to Saturday from 08:00–13:00 and
+                    16:00–19:00, plus our scheduled 2027 Sunday &amp; Public Holiday duty dates.
+                  </p>
+                </div>
+
+                <div class="mt-6 pt-5 border-t border-[#DFECE8]">
+                  <a
+                    href="https://www.facebook.com/standrewpharmacyluqa/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white border border-[#C5DDD5] px-4 py-3 text-sm font-semibold text-[#0F6E57] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57]"
+                  >
+                    <i data-lucide="facebook" class="h-4 w-4 shrink-0" aria-hidden="true"></i>
+                    <span>Follow updates on Facebook</span>
+                    <i data-lucide="external-link" class="h-3.5 w-3.5 opacity-75 shrink-0" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. 2027 Sunday & Public Holiday Duty Dates Section -->
+        <section
+          id="duty-dates"
+          class="bg-[#F7FAF9] py-16 sm:py-20 border-y border-[#E7F0ED]"
+        >
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+              <div>
+                <h2 class="text-2xl font-bold tracking-tight text-[#072E25] sm:text-3xl">
+                  2027 Sunday &amp; Public Holiday Duty Dates
+                </h2>
+                <p class="mt-2 max-w-2xl text-sm text-[#4E6E65] sm:text-base tabular-nums">
+                  On all scheduled duty dates, St. Andrew's Pharmacy is open from
+                  <span class="font-semibold text-[#072E25]">09:00–12:00 &amp; 16:00–19:00</span>.
+                </p>
+              </div>
+
+              <!-- Filter Tabs -->
+              <div
+                role="tablist"
+                aria-label="Filter 2027 duty dates"
+                class="inline-flex items-center gap-1 rounded-xl border border-[#D8E7E2] bg-white p-1 self-start sm:self-auto"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  id="duty-tab-all"
+                  aria-selected="true"
+                  class="rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 bg-[#0F6E57] text-white"
+                >
+                  All (5)
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  id="duty-tab-upcoming"
+                  aria-selected="false"
+                  class="rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 text-[#385850] hover:text-[#072E25] hover:bg-[#F7FAF9]"
+                >
+                  Upcoming (5)
+                </button>
+              </div>
+            </div>
+
+            <div id="duty-dates-container" class="mt-8"></div>
+          </div>
+        </section>
+
+        <!-- 6. Pharmacy & Clinic Care Section -->
+        <section id="services" class="bg-white py-16 sm:py-20">
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="max-w-2xl">
+              <h2 class="text-2xl font-bold tracking-tight text-[#072E25] sm:text-3xl">
+                Pharmacy &amp; Clinic Care
+              </h2>
+              <p class="mt-2 text-sm text-[#4E6E65] sm:text-base">
+                Trusted pharmaceutical guidance, daily wellness essentials, and
+                adjacent clinic care under one roof in central Ħal Luqa.
+              </p>
+            </div>
+
+            <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              <article class="flex flex-col justify-between rounded-2xl border border-[#D8E7E2] bg-white p-6">
+                <div>
+                  <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#ECFDF7] text-[#0F6E57]">
+                    <i data-lucide="pill" class="h-5 w-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="mt-5 text-lg font-semibold text-[#072E25]">
+                    Prescriptions &amp; OTC
+                  </h3>
+                  <p class="mt-2.5 text-sm leading-relaxed text-[#385850]">
+                    Dispensing of NHS and private prescriptions alongside everyday over-the-counter remedies and pharmacist guidance.
+                  </p>
+                </div>
+                <p class="mt-5 pt-4 border-t border-[#EFF5F2] text-xs font-medium text-[#4E6E65]">
+                  Personalised dosage advice &amp; medication checks
+                </p>
+              </article>
+
+              <article class="flex flex-col justify-between rounded-2xl border border-[#D8E7E2] bg-white p-6">
+                <div>
+                  <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#ECFDF7] text-[#0F6E57]">
+                    <i data-lucide="stethoscope" class="h-5 w-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="mt-5 text-lg font-semibold text-[#072E25]">
+                    On-Site Clinic
+                  </h3>
+                  <p class="mt-2.5 text-sm leading-relaxed text-[#385850]">
+                    Paired directly with St. Andrew's Pharmacy Clinic at 25 Triq Dun Pawl for convenient community medical consultations.
+                  </p>
+                </div>
+                <p class="mt-5 pt-4 border-t border-[#EFF5F2] text-xs font-medium text-[#4E6E65]">
+                  St. Andrew's Pharmacy Clinic · Same address
+                </p>
+              </article>
+
+              <article class="flex flex-col justify-between rounded-2xl border border-[#D8E7E2] bg-white p-6">
+                <div>
+                  <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#ECFDF7] text-[#0F6E57]">
+                    <i data-lucide="sparkles" class="h-5 w-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="mt-5 text-lg font-semibold text-[#072E25]">
+                    Skincare &amp; Beauty
+                  </h3>
+                  <p class="mt-2.5 text-sm leading-relaxed text-[#385850]">
+                    A curated range of dermo-cosmetic face care, sun protection, and everyday makeup essentials trusted by local customers.
+                  </p>
+                </div>
+                <p class="mt-5 pt-4 border-t border-[#EFF5F2] text-xs font-medium text-[#4E6E65]">
+                  Face products, skincare &amp; makeup selection
+                </p>
+              </article>
+
+              <article class="flex flex-col justify-between rounded-2xl border border-[#D8E7E2] bg-white p-6">
+                <div>
+                  <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#ECFDF7] text-[#0F6E57]">
+                    <i data-lucide="heart-pulse" class="h-5 w-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="mt-5 text-lg font-semibold text-[#072E25]">
+                    General Health Needs
+                  </h3>
+                  <p class="mt-2.5 text-sm leading-relaxed text-[#385850]">
+                    First-aid supplies, vitamins, family wellness essentials, and attentive guidance from friendly community pharmacists.
+                  </p>
+                </div>
+                <p class="mt-5 pt-4 border-t border-[#EFF5F2] text-xs font-medium text-[#4E6E65]">
+                  Everyday family &amp; preventive care
+                </p>
+              </article>
+            </div>
+
+            <!-- Verified Review Highlight -->
+            <div class="mt-10 rounded-2xl border border-[#D8E7E2] bg-[#F7FAF9] p-6 sm:p-8">
+              <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+                <div class="flex items-start gap-4 max-w-3xl">
+                  <div class="hidden sm:flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#ECFDF7] text-[#0F6E57]">
+                    <i data-lucide="quote" class="h-5 w-5" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <blockquote class="text-base font-medium leading-relaxed text-[#072E25] sm:text-lg">
+                      “The pharmacy is centrally located. Apart from friendly
+                      pharmacists, you can find a good range of makeup and a great
+                      selection of face products.”
+                    </blockquote>
+                    <p class="mt-3 text-sm text-[#4E6E65]">
+                      Customer review on Yellow Malta
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3 border-t border-[#DFECE8] pt-4 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8 shrink-0">
+                  <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white border border-[#D8E7E2]">
+                    <i data-lucide="star" class="h-5 w-5 fill-amber-400 text-amber-500" aria-hidden="true"></i>
+                  </div>
+                  <div>
+                    <p class="text-base font-bold text-[#072E25] tabular-nums">4.4 / 5</p>
+                    <p class="text-xs text-[#4E6E65] tabular-nums">Across 20 Google reviews</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. Location & Contact Section -->
+        <section
+          id="location"
+          class="bg-[#F7FAF9] py-16 sm:py-20 border-t border-[#E7F0ED]"
+        >
+          <div class="mx-auto max-w-6xl px-4 sm:px-6">
+            <div class="max-w-2xl">
+              <h2 class="text-2xl font-bold tracking-tight text-[#072E25] sm:text-3xl">
+                Location &amp; Contact
+              </h2>
+              <p class="mt-2 text-sm text-[#4E6E65] sm:text-base">
+                Visit us in central Ħal Luqa or reach our pharmacy team directly by
+                phone, email, or Facebook.
+              </p>
+            </div>
+
+            <div class="mt-8 grid gap-8 lg:grid-cols-12 items-stretch">
+              <!-- Contact Cards Column -->
+              <div class="lg:col-span-5 flex flex-col justify-between gap-4">
+                <!-- Address Card -->
+                <div class="rounded-2xl border border-[#D8E7E2] bg-white p-5">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-start gap-3">
+                      <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#ECFDF7] text-[#0F6E57]">
+                        <i data-lucide="map-pin" class="h-4 w-4" aria-hidden="true"></i>
+                      </div>
+                      <div>
+                        <p class="text-xs font-medium text-[#4E6E65]">Address</p>
+                        <p class="mt-0.5 text-sm font-semibold text-[#072E25]">
+                          25 Triq Dun Pawl, Ħal Luqa, LQA 1724, Malta
+                        </p>
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      data-copy="25 Triq Dun Pawl, Ħal Luqa, LQA 1724, Malta"
+                      data-copy-label="Address"
+                      class="copy-btn inline-flex items-center gap-1.5 rounded-lg border border-[#D8E7E2] bg-[#F7FAF9] px-3 py-1.5 text-xs font-medium text-[#072E25] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7] shrink-0"
+                    >
+                      <span class="copy-state-default inline-flex items-center gap-1.5">
+                        <i data-lucide="copy" class="h-3.5 w-3.5 text-[#4E6E65]" aria-hidden="true"></i>
+                        <span>Copy</span>
+                      </span>
+                      <span class="copy-state-done hidden items-center gap-1.5">
+                        <i data-lucide="check" class="h-3.5 w-3.5 text-[#0F6E57]" aria-hidden="true"></i>
+                        <span>Copied</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Phone Card -->
+                <div class="rounded-2xl border border-[#D8E7E2] bg-white p-5">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-start gap-3">
+                      <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#ECFDF7] text-[#0F6E57]">
+                        <i data-lucide="phone" class="h-4 w-4" aria-hidden="true"></i>
+                      </div>
+                      <div>
+                        <p class="text-xs font-medium text-[#4E6E65]">Phone</p>
+                        <a
+                          href="tel:+35621820795"
+                          class="mt-0.5 block text-sm font-semibold text-[#072E25] hover:text-[#0F6E57] tabular-nums"
+                        >
+                          +356 2182 0795
+                        </a>
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      data-copy="+356 2182 0795"
+                      data-copy-label="Phone number"
+                      class="copy-btn inline-flex items-center gap-1.5 rounded-lg border border-[#D8E7E2] bg-[#F7FAF9] px-3 py-1.5 text-xs font-medium text-[#072E25] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7] shrink-0"
+                    >
+                      <span class="copy-state-default inline-flex items-center gap-1.5">
+                        <i data-lucide="copy" class="h-3.5 w-3.5 text-[#4E6E65]" aria-hidden="true"></i>
+                        <span>Copy</span>
+                      </span>
+                      <span class="copy-state-done hidden items-center gap-1.5">
+                        <i data-lucide="check" class="h-3.5 w-3.5 text-[#0F6E57]" aria-hidden="true"></i>
+                        <span>Copied</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Email Card -->
+                <div class="rounded-2xl border border-[#D8E7E2] bg-white p-5">
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="flex items-start gap-3 min-w-0">
+                      <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#ECFDF7] text-[#0F6E57]">
+                        <i data-lucide="mail" class="h-4 w-4" aria-hidden="true"></i>
+                      </div>
+                      <div class="min-w-0">
+                        <p class="text-xs font-medium text-[#4E6E65]">Email</p>
+                        <a
+                          href="mailto:standrewpharmacyluqa@gmail.com"
+                          class="mt-0.5 block text-sm font-semibold text-[#072E25] hover:text-[#0F6E57] break-all"
+                        >
+                          standrewpharmacyluqa@gmail.com
+                        </a>
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      data-copy="standrewpharmacyluqa@gmail.com"
+                      data-copy-label="Email address"
+                      class="copy-btn inline-flex items-center gap-1.5 rounded-lg border border-[#D8E7E2] bg-[#F7FAF9] px-3 py-1.5 text-xs font-medium text-[#072E25] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7] shrink-0"
+                    >
+                      <span class="copy-state-default inline-flex items-center gap-1.5">
+                        <i data-lucide="copy" class="h-3.5 w-3.5 text-[#4E6E65]" aria-hidden="true"></i>
+                        <span>Copy</span>
+                      </span>
+                      <span class="copy-state-done hidden items-center gap-1.5">
+                        <i data-lucide="check" class="h-3.5 w-3.5 text-[#0F6E57]" aria-hidden="true"></i>
+                        <span>Copied</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                  <a
+                    href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x130e5b62bbacecd9:0xa9ea35562ab455ba?entry=gemini&utm_source=gemini&utm_campaign=gem-default"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex flex-1 min-w-[180px] items-center justify-center gap-2 rounded-xl bg-[#0F6E57] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#072E25] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap"
+                  >
+                    <i data-lucide="navigation" class="h-4 w-4 shrink-0" aria-hidden="true"></i>
+                    <span>Open in Google Maps</span>
+                  </a>
+
+                  <a
+                    href="https://www.facebook.com/standrewpharmacyluqa/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex flex-1 min-w-[220px] items-center justify-center gap-2 rounded-xl border border-[#C5DDD5] bg-white px-4 py-3 text-sm font-semibold text-[#072E25] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7]/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap"
+                  >
+                    <i data-lucide="facebook" class="h-4 w-4 text-[#0F6E57] shrink-0" aria-hidden="true"></i>
+                    <span>facebook.com/standrewpharmacyluqa</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Map Card Column -->
+              <div class="lg:col-span-7">
+                <div class="relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#D8E7E2] bg-[#F7FAF9] h-full min-h-[340px]">
+                  <!-- Architectural vector street map of 25 Triq Dun Pawl, Hal Luqa -->
+                  <div class="relative flex-1 min-h-[240px] w-full overflow-hidden bg-[#EEF5F2]">
+                    <svg
+                      viewBox="0 0 600 360"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-full w-full object-cover"
+                      role="img"
+                      aria-label="Illustrated location map showing St. Andrew's Pharmacy at 25 Triq Dun Pawl in Ħal Luqa, Malta"
+                    >
+                      <rect width="600" height="360" fill="#EFF5F2" />
+
+                      <g fill="#E2EDE9" stroke="#D1E1DB" stroke-width="1">
+                        <rect x="34" y="28" width="118" height="72" rx="6" />
+                        <rect x="176" y="28" width="142" height="66" rx="6" />
+                        <rect x="348" y="24" width="110" height="78" rx="6" />
+                        <rect x="480" y="34" width="90" height="68" rx="6" />
+
+                        <rect x="34" y="136" width="108" height="88" rx="6" />
+                        <rect x="184" y="132" width="128" height="90" rx="6" />
+                        <rect x="352" y="136" width="106" height="84" rx="6" />
+                        <rect x="482" y="132" width="88" height="92" rx="6" />
+
+                        <rect x="40" y="256" width="122" height="76" rx="6" />
+                        <rect x="192" y="256" width="120" height="74" rx="6" />
+                        <rect x="350" y="254" width="104" height="78" rx="6" />
+                        <rect x="478" y="256" width="92" height="76" rx="6" />
+                      </g>
+
+                      <rect x="196" y="144" width="104" height="66" rx="8" fill="#DCECE6" stroke="#BBD6CC" stroke-width="1" />
+
+                      <path
+                        d="M 162 0 L 162 360 M 332 0 L 332 360 M 468 0 L 468 360"
+                        stroke="#FFFFFF"
+                        stroke-width="12"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M 0 238 L 600 238"
+                        stroke="#FFFFFF"
+                        stroke-width="14"
+                        stroke-linecap="round"
+                      />
+
+                      <path
+                        d="M 0 116 L 600 116"
+                        stroke="#FFFFFF"
+                        stroke-width="22"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M 0 116 L 600 116"
+                        stroke="#C5DDD5"
+                        stroke-width="1.5"
+                        stroke-dasharray="6 6"
+                      />
+
+                      <path
+                        d="M 0 105 L 600 105 M 0 127 L 600 127"
+                        stroke="#D1E2DC"
+                        stroke-width="1"
+                      />
+
+                      <text
+                        x="92"
+                        y="120"
+                        fill="#0F6E57"
+                        font-size="11"
+                        font-weight="600"
+                        font-family="Inter, sans-serif"
+                        letter-spacing="0.04em"
+                      >
+                        TRIQ DUN PAWL
+                      </text>
+                      <text
+                        x="398"
+                        y="120"
+                        fill="#476B61"
+                        font-size="10"
+                        font-weight="500"
+                        font-family="Inter, sans-serif"
+                        letter-spacing="0.04em"
+                      >
+                        TRIQ DUN PAWL
+                      </text>
+                      <text
+                        x="248"
+                        y="181"
+                        text-anchor="middle"
+                        fill="#567A70"
+                        font-size="10"
+                        font-weight="500"
+                        font-family="Inter, sans-serif"
+                      >
+                        Ħal Luqa Centre
+                      </text>
+                      <text
+                        x="402"
+                        y="242"
+                        fill="#5F8278"
+                        font-size="10"
+                        font-weight="500"
+                        font-family="Inter, sans-serif"
+                      >
+                        Triq Santa Marija
+                      </text>
+
+                      <circle cx="300" cy="116" r="36" fill="#0F6E57" fill-opacity="0.10" />
+                      <circle cx="300" cy="116" r="22" fill="#0F6E57" fill-opacity="0.16" />
+
+                      <g transform="translate(280, 62)">
+                        <path
+                          d="M20 0C8.954 0 0 8.954 0 20C0 34 20 52 20 52C20 52 40 34 40 20C40 8.954 31.046 0 20 0Z"
+                          fill="#0F6E57"
+                        />
+                        <circle cx="20" cy="19" r="12" fill="#FFFFFF" />
+                        <rect x="18" y="12.5" width="4" height="13" rx="1" fill="#0F6E57" />
+                        <rect x="13.5" y="17" width="13" height="4" rx="1" fill="#0F6E57" />
+                      </g>
+
+                      <g transform="translate(206, 146)">
+                        <rect
+                          x="0"
+                          y="0"
+                          width="188"
+                          height="44"
+                          rx="10"
+                          fill="#FFFFFF"
+                          stroke="#CBE0D9"
+                          stroke-width="1"
+                        />
+                        <text
+                          x="94"
+                          y="19"
+                          text-anchor="middle"
+                          fill="#072E25"
+                          font-size="12"
+                          font-weight="600"
+                          font-family="Inter, sans-serif"
+                        >
+                          St. Andrew's Pharmacy
+                        </text>
+                        <text
+                          x="94"
+                          y="34"
+                          text-anchor="middle"
+                          fill="#4E6E65"
+                          font-size="10.5"
+                          font-weight="500"
+                          font-family="Inter, sans-serif"
+                        >
+                          25 Triq Dun Pawl · LQA 1724
+                        </text>
+                      </g>
+                    </svg>
+                  </div>
+
+                  <!-- Bottom map card bar -->
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-[#D8E7E2] bg-white px-5 py-4">
+                    <div class="flex items-start gap-3">
+                      <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#ECFDF7] text-[#0F6E57]">
+                        <i data-lucide="map-pin" class="h-4 w-4" aria-hidden="true"></i>
+                      </div>
+                      <div>
+                        <p class="text-sm font-semibold text-[#072E25]">
+                          25 Triq Dun Pawl, Ħal Luqa
+                        </p>
+                        <p class="text-xs text-[#4E6E65]">
+                          LQA 1724 · Central village location in Malta
+                        </p>
+                      </div>
+                    </div>
+
+                    <a
+                      href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x130e5b62bbacecd9:0xa9ea35562ab455ba?entry=gemini&utm_source=gemini&utm_campaign=gem-default"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F6E57] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#072E25] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap shrink-0"
+                    >
+                      <i data-lucide="navigation" class="h-4 w-4" aria-hidden="true"></i>
+                      <span>Open Google Maps Pin</span>
+                      <i data-lucide="external-link" class="h-3.5 w-3.5 opacity-80" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- 8. Footer -->
+      <footer class="border-t border-[#D8E7E2] bg-white py-8">
+        <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 sm:px-6 md:flex-row md:items-center md:justify-between">
+          <div class="space-y-1 text-sm">
+            <p class="font-semibold text-[#072E25]">
+              St. Andrew's Pharmacy · Ħal Luqa, Malta
+            </p>
+            <p class="text-xs text-[#4E6E65] tabular-nums">
+              25 Triq Dun Pawl · +356 2182 0795 · Official hours confirmed Jan 2027
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#4E6E65]">
+            <a
+              href="https://snowypalter.github.io/BREATODOX-STUDIO-2.0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-medium text-[#072E25] hover:text-[#0F6E57] hover:underline"
+            >
+              Free preview layout crafted by Breatodox Studio
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="https://www.instagram.com/breatodox_/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-medium text-[#0F6E57] hover:underline"
+            >
+              Instagram
+            </a>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Toast Notification -->
+      <div
+        id="toast"
+        role="status"
+        aria-live="polite"
+        class="hidden fixed bottom-5 right-5 z-50 items-center gap-2.5 rounded-xl bg-[#072E25] px-4 py-3 text-sm font-medium text-white shadow-lg"
+      >
+        <i data-lucide="check" class="h-4 w-4 text-[#6EE7B7] shrink-0" aria-hidden="true"></i>
+        <span id="toast-message"></span>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        var DUTY_DATES_2027 = [
+          {
+            id: '2027-03-07',
+            isoDate: '2027-03-07',
+            dayName: 'Sunday',
+            formattedDate: 'Sunday, 7 March 2027',
+            shortDate: '7 March 2027',
+            dutyType: 'Sunday Duty',
+            hoursLabel: '09:00–12:00 & 16:00–19:00',
+            utcStart: '20270307T080000Z',
+            utcEnd: '20270307T180000Z',
+          },
+          {
+            id: '2027-05-09',
+            isoDate: '2027-05-09',
+            dayName: 'Sunday',
+            formattedDate: 'Sunday, 9 May 2027',
+            shortDate: '9 May 2027',
+            dutyType: 'Sunday Duty',
+            hoursLabel: '09:00–12:00 & 16:00–19:00',
+            utcStart: '20270509T070000Z',
+            utcEnd: '20270509T170000Z',
+          },
+          {
+            id: '2027-07-25',
+            isoDate: '2027-07-25',
+            dayName: 'Sunday',
+            formattedDate: 'Sunday, 25 July 2027',
+            shortDate: '25 July 2027',
+            dutyType: 'Sunday Duty',
+            hoursLabel: '09:00–12:00 & 16:00–19:00',
+            utcStart: '20270725T070000Z',
+            utcEnd: '20270725T170000Z',
+          },
+          {
+            id: '2027-10-10',
+            isoDate: '2027-10-10',
+            dayName: 'Sunday',
+            formattedDate: 'Sunday, 10 October 2027',
+            shortDate: '10 October 2027',
+            dutyType: 'Sunday Duty',
+            hoursLabel: '09:00–12:00 & 16:00–19:00',
+            utcStart: '20271010T070000Z',
+            utcEnd: '20271010T170000Z',
+          },
+          {
+            id: '2027-12-25',
+            isoDate: '2027-12-25',
+            dayName: 'Saturday',
+            formattedDate: 'Saturday, 25 December 2027',
+            shortDate: '25 December 2027',
+            dutyType: 'Christmas Duty',
+            hoursLabel: '09:00–12:00 & 16:00–19:00',
+            utcStart: '20271225T080000Z',
+            utcEnd: '20271225T180000Z',
+          },
+        ];
+
+        var WEEKLY_SCHEDULE = [
+          { weekdayIndex: 1, day: 'Monday', morning: '08:00–13:00', evening: '16:00–19:00', isClosed: false },
+          { weekdayIndex: 2, day: 'Tuesday', morning: '08:00–13:00', evening: '16:00–19:00', isClosed: false },
+          { weekdayIndex: 3, day: 'Wednesday', morning: '08:00–13:00', evening: '16:00–19:00', isClosed: false },
+          { weekdayIndex: 4, day: 'Thursday', morning: '08:00–13:00', evening: '16:00–19:00', isClosed: false },
+          { weekdayIndex: 5, day: 'Friday', morning: '08:00–13:00', evening: '16:00–19:00', isClosed: false },
+          { weekdayIndex: 6, day: 'Saturday', morning: '08:00–13:00', evening: '16:00–19:00', isClosed: false },
+          { weekdayIndex: 0, day: 'Sunday', morning: 'Closed', evening: 'See 2027 duty dates', isClosed: true },
+        ];
+
+        var WEEKDAY_MAP = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        var FULL_DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+        var activeDutyFilter = 'all';
+        var toastTimer = null;
+        var lastScheduleKey = '';
+        var lastIsoDate = '';
+
+        function addDaysToIso(isoDate, daysToAdd) {
+          var parts = isoDate.split('-').map(Number);
+          var dt = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2] + daysToAdd));
+          var yy = dt.getUTCFullYear();
+          var mm = String(dt.getUTCMonth() + 1).padStart(2, '0');
+          var dd = String(dt.getUTCDate()).padStart(2, '0');
+          return yy + '-' + mm + '-' + dd;
+        }
+
+        function findNextOpenDayLabel(todayIso, todayWeekday) {
+          for (var offset = 1; offset <= 7; offset++) {
+            var candidateIso = addDaysToIso(todayIso, offset);
+            var candidateWeekday = (todayWeekday + offset) % 7;
+            var duty = DUTY_DATES_2027.find(function (d) { return d.isoDate === candidateIso; });
+            if (duty) {
+              return {
+                label: offset === 1 ? 'tomorrow' : FULL_DAY_NAMES[candidateWeekday],
+                opensAt: '09:00 (Duty)',
+              };
+            }
+            if (candidateWeekday !== 0) {
+              return {
+                label: offset === 1 ? 'tomorrow' : FULL_DAY_NAMES[candidateWeekday],
+                opensAt: '08:00',
+              };
+            }
+          }
+          return { label: 'Monday', opensAt: '08:00' };
+        }
+
+        function getMaltaStatus(now) {
+          var partsFormatter = new Intl.DateTimeFormat('en-GB', {
+            timeZone: 'Europe/Malta',
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit',
+            weekday: 'short',
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            hour12: false,
+            timeZoneName: 'short',
+          });
+
+          var parts = partsFormatter.formatToParts(now);
+          function getPart(type) {
+            var found = parts.find(function (p) { return p.type === type; });
+            return found ? found.value : '';
+          }
+
+          var year = getPart('year');
+          var month = getPart('month');
+          var day = getPart('day');
+          var weekdayShort = getPart('weekday');
+          var hour = Number(getPart('hour'));
+          if (hour === 24) hour = 0;
+          var minute = Number(getPart('minute'));
+          var second = Number(getPart('second'));
+          var tzName = getPart('timeZoneName') || 'CET';
+
+          var isoDate = year + '-' + month + '-' + day;
+          var weekdayIndex = WEEKDAY_MAP[weekdayShort] !== undefined ? WEEKDAY_MAP[weekdayShort] : 1;
+          var minutesSinceMidnight = hour * 60 + minute;
+
+          var maltaTimeString =
+            String(hour).padStart(2, '0') + ':' +
+            String(minute).padStart(2, '0') + ':' +
+            String(second).padStart(2, '0');
+
+          var dateDisplayFormatter = new Intl.DateTimeFormat('en-GB', {
+            timeZone: 'Europe/Malta',
+            weekday: 'long',
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric',
+          });
+          var maltaDateString = dateDisplayFormatter.format(now);
+
+          var todayDuty = DUTY_DATES_2027.find(function (d) { return d.isoDate === isoDate; });
+
+          var isOpen = false;
+          var isMiddayBreak = false;
+          var statusLabel = 'Closed';
+          var statusDetail = '';
+
+          if (todayDuty) {
+            if (minutesSinceMidnight >= 540 && minutesSinceMidnight < 720) {
+              isOpen = true;
+              statusLabel = 'Open Now';
+              statusDetail = todayDuty.dutyType + ' · Closes at 12:00';
+            } else if (minutesSinceMidnight >= 720 && minutesSinceMidnight < 960) {
+              isMiddayBreak = true;
+              statusLabel = 'Midday Break';
+              statusDetail = todayDuty.dutyType + ' · Reopens at 16:00';
+            } else if (minutesSinceMidnight >= 960 && minutesSinceMidnight < 1140) {
+              isOpen = true;
+              statusLabel = 'Open Now';
+              statusDetail = todayDuty.dutyType + ' · Closes at 19:00';
+            } else if (minutesSinceMidnight < 540) {
+              statusLabel = 'Closed';
+              statusDetail = todayDuty.dutyType + ' · Opens today at 09:00';
+            } else {
+              var nextDutyOpen = findNextOpenDayLabel(isoDate, weekdayIndex);
+              statusLabel = 'Closed';
+              statusDetail = 'Opens ' + nextDutyOpen.label + ' at ' + nextDutyOpen.opensAt;
+            }
+          } else if (weekdayIndex === 0) {
+            statusLabel = 'Closed';
+            statusDetail = 'Sunday · Opens Monday at 08:00';
+          } else {
+            if (minutesSinceMidnight >= 480 && minutesSinceMidnight < 780) {
+              isOpen = true;
+              statusLabel = 'Open Now';
+              statusDetail = 'Closes at 13:00 for midday break';
+            } else if (minutesSinceMidnight >= 780 && minutesSinceMidnight < 960) {
+              isMiddayBreak = true;
+              statusLabel = 'Midday Break';
+              statusDetail = 'Reopens at 16:00 until 19:00';
+            } else if (minutesSinceMidnight >= 960 && minutesSinceMidnight < 1140) {
+              isOpen = true;
+              statusLabel = 'Open Now';
+              statusDetail = 'Open until 19:00';
+            } else if (minutesSinceMidnight < 480) {
+              statusLabel = 'Closed';
+              statusDetail = 'Opens today at 08:00';
+            } else {
+              var nextRegOpen = findNextOpenDayLabel(isoDate, weekdayIndex);
+              statusLabel = 'Closed';
+              statusDetail = 'Opens ' + nextRegOpen.label + ' at ' + nextRegOpen.opensAt;
+            }
+          }
+
+          return {
+            isOpen: isOpen,
+            isMiddayBreak: isMiddayBreak,
+            isDutyDay: Boolean(todayDuty),
+            statusLabel: statusLabel,
+            statusDetail: statusDetail,
+            maltaTimeString: maltaTimeString,
+            maltaDateString: maltaDateString,
+            maltaTzAbbr: tzName,
+            weekdayIndex: weekdayIndex,
+            isoDate: isoDate,
+          };
+        }
+
+        function refreshIcons() {
+          if (window.lucide && typeof window.lucide.createIcons === 'function') {
+            window.lucide.createIcons();
+          }
+        }
+
+        function showToast(message) {
+          var toast = document.getElementById('toast');
+          var toastMessage = document.getElementById('toast-message');
+          if (!toast || !toastMessage) return;
+
+          toastMessage.textContent = message;
+          toast.classList.remove('hidden');
+          toast.classList.add('flex');
+
+          if (toastTimer) {
+            window.clearTimeout(toastTimer);
+          }
+          toastTimer = window.setTimeout(function () {
+            toast.classList.remove('flex');
+            toast.classList.add('hidden');
+          }, 2800);
+        }
+
+        function downloadDutyIcs(duty) {
+          var uid = 'standrews-duty-' + duty.isoDate + '@standrewspharmacy.mt';
+          var nowStamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+
+          var icsLines = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//St. Andrews Pharmacy Hal Luqa//2027 Duty Roster//EN',
+            'CALSCALE:GREGORIAN',
+            'METHOD:PUBLISH',
+            'BEGIN:VEVENT',
+            'UID:' + uid,
+            'DTSTAMP:' + nowStamp,
+            'DTSTART:' + duty.utcStart,
+            'DTEND:' + duty.utcEnd,
+            "SUMMARY:St. Andrew's Pharmacy — " + duty.dutyType + ' (09:00–12:00 & 16:00–19:00)',
+            "DESCRIPTION:St. Andrew's Pharmacy in Hal Luqa is open on " + duty.dutyType + ' from 09:00 to 12:00 and 16:00 to 19:00 (Malta time). Phone: +356 2182 0795.',
+            'LOCATION:25 Triq Dun Pawl\\, Hal Luqa\\, LQA 1724\\, Malta',
+            'STATUS:CONFIRMED',
+            'END:VEVENT',
+            'END:VCALENDAR',
+          ];
+
+          var blob = new Blob([icsLines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement('a');
+          link.href = url;
+          link.download = 'st-andrews-pharmacy-duty-' + duty.isoDate + '.ics';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+
+          showToast('Calendar file saved for ' + duty.shortDate);
+        }
+
+        function renderWeeklySchedule(status) {
+          var list = document.getElementById('weekly-schedule-list');
+          if (!list) return;
+
+          var html = WEEKLY_SCHEDULE.map(function (row) {
+            var isToday = row.weekdayIndex === status.weekdayIndex;
+            var rowBg = isToday ? 'bg-[#ECFDF7]/75' : 'bg-white';
+            var dayColor = isToday ? 'text-[#0F6E57]' : 'text-[#072E25]';
+
+            var badges = '';
+            if (isToday) {
+              badges += '<span class="inline-flex items-center rounded-md bg-[#0F6E57] px-2 py-0.5 text-xs font-semibold text-white">Today</span>';
+            }
+            if (isToday && status.isDutyDay) {
+              badges += '<span class="text-xs font-medium text-[#0F6E57]">Duty Hours Active Today</span>';
+            }
+
+            var rightHtml;
+            if (row.isClosed) {
+              rightHtml =
+                '<div class="flex flex-wrap items-center gap-2 text-sm tabular-nums">' +
+                '<span class="font-medium text-[#4E6E65]">Closed</span>' +
+                '<span class="text-[#8FA8A0]" aria-hidden="true">·</span>' +
+                '<a href="#duty-dates" class="font-medium text-[#0F6E57] hover:underline">See 2027 duty dates</a>' +
+                '</div>';
+            } else {
+              rightHtml =
+                '<div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-medium text-[#072E25] tabular-nums">' +
+                '<span>' + row.morning + '</span>' +
+                '<span class="text-[#9DB5AE]" aria-hidden="true">&amp;</span>' +
+                '<span>' + row.evening + '</span>' +
+                '</div>';
+            }
+
+            return (
+              '<div class="flex flex-col gap-2 px-5 py-4 sm:flex-row sm:items-center sm:justify-between ' + rowBg + '">' +
+              '<div class="flex items-center gap-3">' +
+              '<span class="text-sm font-semibold ' + dayColor + '">' + row.day + '</span>' +
+              badges +
+              '</div>' +
+              rightHtml +
+              '</div>'
+            );
+          }).join('');
+
+          list.innerHTML = html;
+        }
+
+        function renderDutyDates(isoDate) {
+          var container = document.getElementById('duty-dates-container');
+          var tabAll = document.getElementById('duty-tab-all');
+          var tabUpcoming = document.getElementById('duty-tab-upcoming');
+          if (!container || !tabAll || !tabUpcoming) return;
+
+          var upcoming = DUTY_DATES_2027.filter(function (d) { return d.isoDate >= isoDate; });
+          var visible = activeDutyFilter === 'all' ? DUTY_DATES_2027 : upcoming;
+
+          tabAll.textContent = 'All (' + DUTY_DATES_2027.length + ')';
+          tabUpcoming.textContent = 'Upcoming (' + upcoming.length + ')';
+
+          var activeClasses = 'rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 bg-[#0F6E57] text-white';
+          var inactiveClasses = 'rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 text-[#385850] hover:text-[#072E25] hover:bg-[#F7FAF9]';
+
+          tabAll.className = activeDutyFilter === 'all' ? activeClasses : inactiveClasses;
+          tabAll.setAttribute('aria-selected', activeDutyFilter === 'all' ? 'true' : 'false');
+          tabUpcoming.className = activeDutyFilter === 'upcoming' ? activeClasses : inactiveClasses;
+          tabUpcoming.setAttribute('aria-selected', activeDutyFilter === 'upcoming' ? 'true' : 'false');
+
+          // Update Next Sunday Duty in hero Quick Details
+          var nextSunday = DUTY_DATES_2027.find(function (d) {
+            return d.isoDate >= isoDate && d.dayName === 'Sunday';
+          }) || DUTY_DATES_2027[0];
+          var heroNextDateEl = document.getElementById('hero-next-sunday-duty');
+          var heroNextHoursEl = document.getElementById('hero-next-sunday-hours');
+          if (heroNextDateEl) heroNextDateEl.textContent = nextSunday.formattedDate;
+          if (heroNextHoursEl) heroNextHoursEl.textContent = 'Duty hours: ' + nextSunday.hoursLabel;
+
+          if (visible.length === 0) {
+            container.innerHTML =
+              '<div class="rounded-2xl border border-[#D8E7E2] bg-white p-8 text-center">' +
+              '<p class="text-sm font-medium text-[#072E25]">All 2027 scheduled duty dates have passed.</p>' +
+              '<button type="button" id="show-all-duty-btn" class="mt-3 text-sm font-semibold text-[#0F6E57] hover:underline">Show all 2027 dates</button>' +
+              '</div>';
+            var resetBtn = document.getElementById('show-all-duty-btn');
+            if (resetBtn) {
+              resetBtn.addEventListener('click', function () {
+                activeDutyFilter = 'all';
+                renderDutyDates(isoDate);
+              });
+            }
+            return;
+          }
+
+          var firstUpcomingId = upcoming.length > 0 ? upcoming[0].id : null;
+
+          var cardsHtml = visible.map(function (duty) {
+            var isNext = firstUpcomingId === duty.id;
+            var isPast = duty.isoDate < isoDate;
+            var borderClass = isNext && !isPast ? 'border-[#0F6E57]/45' : 'border-[#D8E7E2]';
+            var statusTag = isPast ? 'Completed' : (isNext ? 'Next Duty' : '2027 Roster');
+
+            return (
+              '<article class="flex flex-col justify-between rounded-2xl border bg-white p-5 transition-colors ' + borderClass + '">' +
+              '<div>' +
+              '<div class="flex items-center justify-between gap-2 text-xs text-[#4E6E65]">' +
+              '<span class="font-semibold text-[#0F6E57]">' + duty.dutyType + '</span>' +
+              '<span class="tabular-nums font-medium">' + statusTag + '</span>' +
+              '</div>' +
+              '<h3 class="mt-2.5 text-lg font-semibold text-[#072E25]">' + duty.formattedDate + '</h3>' +
+              '<div class="mt-3 flex items-center gap-2 text-sm text-[#385850] tabular-nums">' +
+              '<i data-lucide="clock" class="h-4 w-4 text-[#0F6E57] shrink-0" aria-hidden="true"></i>' +
+              '<span>' + duty.hoursLabel + '</span>' +
+              '</div>' +
+              '</div>' +
+              '<div class="mt-5 pt-4 border-t border-[#EFF5F2]">' +
+              '<button type="button" data-duty-id="' + duty.id + '" class="save-ics-btn inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#C5DDD5] bg-[#F7FAF9] px-4 py-2.5 text-sm font-semibold text-[#072E25] transition-colors hover:border-[#0F6E57] hover:bg-[#ECFDF7] hover:text-[#0F6E57] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F6E57] whitespace-nowrap">' +
+              '<i data-lucide="calendar-plus" class="h-4 w-4 text-[#0F6E57] shrink-0" aria-hidden="true"></i>' +
+              '<span>Save to Calendar</span>' +
+              '</button>' +
+              '</div>' +
+              '</article>'
+            );
+          }).join('');
+
+          container.innerHTML = '<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">' + cardsHtml + '</div>';
+
+          var saveButtons = container.querySelectorAll('.save-ics-btn');
+          saveButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var id = btn.getAttribute('data-duty-id');
+              var duty = DUTY_DATES_2027.find(function (d) { return d.id === id; });
+              if (duty) downloadDutyIcs(duty);
+            });
+          });
+
+          refreshIcons();
+        }
+
+        function updateLiveStatus() {
+          var status = getMaltaStatus(new Date());
+
+          // Update live clocks every second
+          var heroTz = document.getElementById('hero-malta-tz');
+          var heroTime = document.getElementById('hero-malta-time');
+          var heroDate = document.getElementById('hero-malta-date');
+          var hoursTz = document.getElementById('hours-malta-tz');
+          var hoursTime = document.getElementById('hours-malta-time');
+
+          if (heroTz) heroTz.textContent = status.maltaTzAbbr;
+          if (heroTime) heroTime.textContent = status.maltaTimeString;
+          if (heroDate) heroDate.textContent = status.maltaDateString;
+          if (hoursTz) hoursTz.textContent = status.maltaTzAbbr;
+          if (hoursTime) hoursTime.textContent = status.maltaTimeString;
+
+          // Update Open/Closed badge
+          var badge = document.getElementById('hero-status-badge');
+          var labelEl = document.getElementById('hero-status-label');
+          var detailEl = document.getElementById('hero-status-detail');
+          if (badge && labelEl && detailEl) {
+            var colorClasses = status.isOpen
+              ? 'border-[#B6E4D4] bg-[#ECFDF7] text-[#0F6E57]'
+              : status.isMiddayBreak
+              ? 'border-amber-200 bg-amber-50 text-amber-900'
+              : 'border-[#D8E7E2] bg-white text-[#2A4D44]';
+            badge.className = 'inline-flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium ' + colorClasses;
+            labelEl.textContent = status.statusLabel;
+            detailEl.textContent = status.statusDetail;
+          }
+
+          // Re-render schedule only when day or duty flag changes
+          var scheduleKey = status.weekdayIndex + '-' + (status.isDutyDay ? '1' : '0');
+          if (scheduleKey !== lastScheduleKey) {
+            lastScheduleKey = scheduleKey;
+            renderWeeklySchedule(status);
+          }
+
+          // Re-render duty dates only when Malta calendar date changes
+          if (status.isoDate !== lastIsoDate) {
+            lastIsoDate = status.isoDate;
+            renderDutyDates(status.isoDate);
+          }
+        }
+
+        // Copy-to-clipboard buttons
+        function bindCopyButtons() {
+          var copyButtons = document.querySelectorAll('.copy-btn');
+          copyButtons.forEach(function (btn) {
+            var resetTimer = null;
+            btn.addEventListener('click', function () {
+              var text = btn.getAttribute('data-copy') || '';
+              var label = btn.getAttribute('data-copy-label') || 'Text';
+              var defaultState = btn.querySelector('.copy-state-default');
+              var doneState = btn.querySelector('.copy-state-done');
+
+              function onCopied() {
+                showToast(label + ' copied to clipboard');
+                if (defaultState && doneState) {
+                  defaultState.classList.add('hidden');
+                  defaultState.classList.remove('inline-flex');
+                  doneState.classList.remove('hidden');
+                  doneState.classList.add('inline-flex');
+                }
+                if (resetTimer) window.clearTimeout(resetTimer);
+                resetTimer = window.setTimeout(function () {
+                  if (defaultState && doneState) {
+                    doneState.classList.add('hidden');
+                    doneState.classList.remove('inline-flex');
+                    defaultState.classList.remove('hidden');
+                    defaultState.classList.add('inline-flex');
+                  }
+                }, 2000);
+              }
+
+              if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+                navigator.clipboard.writeText(text).then(onCopied).catch(function () {
+                  fallbackCopy(text);
+                  onCopied();
+                });
+              } else {
+                fallbackCopy(text);
+                onCopied();
+              }
+            });
+          });
+        }
+
+        function fallbackCopy(value) {
+          var textarea = document.createElement('textarea');
+          textarea.value = value;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'absolute';
+          textarea.style.left = '-9999px';
+          document.body.appendChild(textarea);
+          textarea.select();
+          document.execCommand('copy');
+          document.body.removeChild(textarea);
+        }
+
+        // Mobile menu toggle
+        function bindMobileMenu() {
+          var menuBtn = document.getElementById('mobile-menu-btn');
+          var drawer = document.getElementById('mobile-nav-drawer');
+          var iconOpen = document.getElementById('mobile-menu-icon-open');
+          var iconClose = document.getElementById('mobile-menu-icon-close');
+          if (!menuBtn || !drawer) return;
+
+          function setOpen(open) {
+            menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            menuBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+            if (open) {
+              drawer.classList.remove('hidden');
+              if (iconOpen) iconOpen.classList.add('hidden');
+              if (iconClose) iconClose.classList.remove('hidden');
+            } else {
+              drawer.classList.add('hidden');
+              if (iconOpen) iconOpen.classList.remove('hidden');
+              if (iconClose) iconClose.classList.add('hidden');
+            }
+          }
+
+          menuBtn.addEventListener('click', function () {
+            var isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+            setOpen(!isOpen);
+          });
+
+          var mobileLinks = drawer.querySelectorAll('.mobile-nav-link');
+          mobileLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+              setOpen(false);
+            });
+          });
+        }
+
+        // Duty filter tabs
+        function bindDutyTabs() {
+          var tabAll = document.getElementById('duty-tab-all');
+          var tabUpcoming = document.getElementById('duty-tab-upcoming');
+          if (tabAll) {
+            tabAll.addEventListener('click', function () {
+              activeDutyFilter = 'all';
+              renderDutyDates(lastIsoDate || getMaltaStatus(new Date()).isoDate);
+            });
+          }
+          if (tabUpcoming) {
+            tabUpcoming.addEventListener('click', function () {
+              activeDutyFilter = 'upcoming';
+              renderDutyDates(lastIsoDate || getMaltaStatus(new Date()).isoDate);
+            });
+          }
+        }
+
+        // Initialize app
+        refreshIcons();
+        bindMobileMenu();
+        bindCopyButtons();
+        bindDutyTabs();
+        updateLiveStatus();
+        window.setInterval(updateLiveStatus, 1000);
+      })();
+    </script>
   </body>
 </html>
